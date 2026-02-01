@@ -1,0 +1,5 @@
+{
+  "name": "Coin Flip",
+  "description": "A simple, lightweight app to flip a coin and decide Heads or Tails.",
+  "requestFramePermissions": []
+}
